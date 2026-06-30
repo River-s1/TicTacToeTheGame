@@ -1,0 +1,40 @@
+
+
+Version:	3.50
+CmdLine:	C:\Users\RuLonely\Documents\codes\TicTactoe\tTictacBro.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\RuLonely\Documents\codes\TicTactoe\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.008.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot
+Substitute:	PATH = C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Users\RuLonely\AppData\Local\Microsoft\WindowsApps;D:\Microsoft VS Code\bin;C:\Users\RuLonely\AppData\Local\PowerToys\DSCModules\;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Users\RuLonely\AppData\Local\Microsoft\WindowsApps;D:\Microsoft VS Code\bin;C:\Users\RuLonely\AppData\Local\PowerToys\DSCModules\;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin\javaw.exe (OK)
+Version string: 1.025.000_002 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin\javaw.exe
+Launcher args:	-jar "C:\Users\RuLonely\Documents\codes\TicTactoe\tTictacBro.exe"
+Args length:	65/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\RuLonely\Documents\codes\TicTactoe\TicTacBro.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\RuLonely\Documents\codes\TicTactoe\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.008.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot
+Substitute:	PATH = C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Users\RuLonely\AppData\Local\Microsoft\WindowsApps;D:\Microsoft VS Code\bin;C:\Users\RuLonely\AppData\Local\PowerToys\DSCModules\;;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Users\RuLonely\AppData\Local\Microsoft\WindowsApps;D:\Microsoft VS Code\bin;C:\Users\RuLonely\AppData\Local\PowerToys\DSCModules\;;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin\javaw.exe (OK)
+Version string: 1.025.000_002 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin\javaw.exe
+Launcher args:	-jar "C:\Users\RuLonely\Documents\codes\TicTactoe\TicTacBro.exe"
+Args length:	64/32768 chars
+Exit code:	0
